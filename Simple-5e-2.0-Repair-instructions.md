@@ -1,4 +1,9 @@
-## Fix for Custom Counters with maximum values
+## List of Fixes
+
+- [Custom Counters with buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions/_edit#custom-counters-with-buggy-in-macros-made-with-create-actions)
+- [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
+
+## Custom Counters with buggy in macros made with 'Create Actions'
 In version 2.0, actions created with the Create Action macro which adjust a custom counter with maximum values are incorrectly reassigning the counter cost. This causes issues, for instance counters will be reduced to -1 instead of 0.
 
 To fix the Create Action macro, edit it and **entirely replace line 352** with the code below:

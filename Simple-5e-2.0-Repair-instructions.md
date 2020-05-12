@@ -1,6 +1,6 @@
 ## List of Fixes
 
-- [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions/_edit#custom-counters-buggy-in-macros-made-with-create-actions)
+- [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions/#custom-counters-buggy-in-macros-made-with-create-actions)
 - [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
 
 ## Custom Counters buggy in macros made with 'Create Actions'

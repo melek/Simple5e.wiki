@@ -7,3 +7,14 @@ To fix the Create Action macro, edit it and **entirely replace line 352** with t
 *Note*: Don't worry about the weird linebreaks above; it will appear as a solid block in MapTool.
 
 *Comment*: The counter code is wrapped around action code with encoded macro commands that are pregenerated using the `encode()` function. You can actually `decode()` these chunks to view them if you want to add your own boilerplate to these snippets.
+
+## Players cannot create actions
+At least one user has had an issue with the Create Action macro not working for players. This likely has to do with GM macros not properly being 'trusted' (a bug in MapTool).
+
+To fix:
+- Edit the CAMPAIGN Panel 'Create Action' macro. 
+- REMOVE line 7: `[macro("Create Action@GM"):""]`
+- Copy the ENTIRE GM Panel 'Create Action' macro into the clipboard. 
+- Paste the ENTIRE GM Panel 'Create Action' macro into the CAMPAIGN panel version, beginning at Line 7.
+
+That's it! You can remove the GM panel version of the macro if you wish. If you keep the GM copy of the macro, you'll have to edit the macro in both places if you update it.

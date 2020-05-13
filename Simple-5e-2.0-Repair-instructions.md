@@ -1,6 +1,7 @@
 ## List of Fixes for Simple5e 2.0
 
 - [Players can change and view NPC hit points](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-can-change-and-view-npc-hit-points)
+- [Initiative bonus exposed when rolling NPC initiative](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#initiative-bonus-exposed-when-rolling-npc-initiative)
 - [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions)
 - [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
 - [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long)
@@ -17,6 +18,13 @@ To fix it, edit the 'Damage NPC' and 'Heal NPC' macros, insert a new line after 
 > }]```
 
 *Note*: Simple 5e has a trust-based approach. Players can use most macros on the Campaign panel to affect monsters as a way to help the DM's bookkeeping. However, you can add the above snippet to the top of any Campaign macros you want to prevent Players from using on tokens they do not own. Just remember to put it directly after chat commands like `/self` or `/me`.
+
+## Initiative bonus exposed when rolling NPC initiative
+When players or the GM click the 'Roll Initiative' campaign macro, players can mouse over the roll text to see the NPC's raw roll and bonus.
+
+To fix, edit the 'Roll Initiative' and change `[t: ` to `[gt: ` on line 2.
+
+*Comment*: The `[gt:]` roll option displays the tooltip to GMs, and acts like `[r:]` to players.
 
 ## Custom Counters buggy in macros made with 'Create Actions'
 Actions created with the Create Action macro which adjust a custom counter with maximum values are incorrectly reassigning the counter cost. This causes issues, for instance counters will be reduced to -1 instead of 0.

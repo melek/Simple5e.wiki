@@ -1,10 +1,25 @@
-## List of Fixes
+## List of Fixes for Simple5e 2.0
 
+- [Players can change and view NPC hit points](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-can-change-and-view-npc-hit-points)
 - [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions)
 - [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
 - [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long)
+
+## Players can change and view NPC hit points
+Players can use the 'Damage NPC' and 'Heal NPC' macros on the campaign panel to update monster HP. This also outputs the actual monster HP to the player who runs it.
+
+To fix it, edit the 'Damage NPC' and 'Heal NPC' macros, insert a new line after line 1 and insert this snippet:
+> ```[h: "<!-- Prevent players from altering tokens they do not own. -->"]
+> [h, if(!isGM()), code: {
+> 	[vToken = currentToken()]
+> 	[vOwned = getOwned()]
+> 	[if(!listContains(vOwned, vToken)): assert(0, "Only GMs may run the '" + getMacroName() + "' macro on a token they do not own.", 0)]
+> }]```
+
+*Note*: Simple 5e has a trust-based approach. Players can use most macros on the Campaign panel to affect monsters as a way to help the DM's bookkeeping. However, you can add the above snippet to the top of any Campaign macros you want to prevent Players from using on tokens they do not own. Just remember to put it directly after chat commands like `/self` or `/me`.
+
 ## Custom Counters buggy in macros made with 'Create Actions'
-In version 2.0, actions created with the Create Action macro which adjust a custom counter with maximum values are incorrectly reassigning the counter cost. This causes issues, for instance counters will be reduced to -1 instead of 0.
+Actions created with the Create Action macro which adjust a custom counter with maximum values are incorrectly reassigning the counter cost. This causes issues, for instance counters will be reduced to -1 instead of 0.
 
 To fix the **Create Action** macro, edit it from the GM Macro panel and **entirely replace code lines specified** with the code below:
 - Replace Line **350** with:

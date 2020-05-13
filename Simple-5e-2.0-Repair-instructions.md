@@ -2,7 +2,7 @@
 
 - [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions)
 - [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
-
+- [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long)
 ## Custom Counters buggy in macros made with 'Create Actions'
 In version 2.0, actions created with the Create Action macro which adjust a custom counter with maximum values are incorrectly reassigning the counter cost. This causes issues, for instance counters will be reduced to -1 instead of 0.
 
@@ -27,3 +27,6 @@ To fix:
 - Paste the ENTIRE GM Panel 'Create Action' macro into the CAMPAIGN panel version, beginning at Line 7.
 
 That's it! You can remove the GM panel version of the macro if you wish. If you keep the GM copy of the macro, you'll have to edit the macro in both places if you update it.
+
+## Some tooltips too long
+In the lower part of the Campaign macro panel, some tooltips are obnoxiously long. To shorten them, right click on the macro, select the 'Details' tab, and shorten or delete the entire tooltip for each offending macro.

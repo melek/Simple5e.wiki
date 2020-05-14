@@ -16,12 +16,14 @@ The following issues are also known and you can resolve them by updating to Simp
 Players can use the 'Damage NPC' and 'Heal NPC' macros on the campaign panel to update monster HP. This also outputs the actual monster HP to the player who runs it.
 
 To fix it, edit the 'Damage NPC' and 'Heal NPC' macros, insert a new line after line 1 and insert this snippet:
-> ```[h: "<!-- Prevent players from altering tokens they do not own. -->"]
+> ```
+> [h: "<!-- Prevent players from altering tokens they do not own. -->"]
 > [h, if(!isGM()), code: {
 > 	[vToken = currentToken()]
 > 	[vOwned = getOwned()]
 > 	[if(!listContains(vOwned, vToken)): assert(0, "Only GMs may run the '" + getMacroName() + "' macro on a token they do not own.", 0)]
-> }]```
+> }]
+> ```
 
 *Note*: Simple 5e has a trust-based approach. Players can use most macros on the Campaign panel to affect monsters as a way to help the DM's bookkeeping. However, you can add the above snippet to the top of any Campaign macros you want to prevent Players from using on tokens they do not own. Just remember to put it directly after chat commands like `/self` or `/me`.
 

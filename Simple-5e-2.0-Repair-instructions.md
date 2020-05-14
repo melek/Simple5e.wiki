@@ -5,13 +5,13 @@
 - [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions) (#6)
 - [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions) (#9)
 - [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long) (#2)
-- [Remove All macro doesn't handle invisibility and inspiration properly](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#) (#5)
+- [Remove All macro doesn't handle invisibility and inspiration properly](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#remove-all-macro-doesnt-handle-invisibility-and-inspiration-properly) (#5)
 
 The following issues are also known and you can resolve them by updating to Simple5e 2.1:
 - Invisibility macro shows players too much information and fails on multiple tokens (#13)
 - TempHP not calculated in Heal and Damage NPC campaign macros (#10)
 - 'Dead' state too distracting (#12)
-- 
+- 'Configure Token' doesn't load 'Tweak Token' correctly on new tokens when run by players (#4)
 
 ## Players can change and view NPC hit points
 Players can use the 'Damage NPC' and 'Heal NPC' macros on the campaign panel to update monster HP. This also outputs the actual monster HP to the player who runs it.

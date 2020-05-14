@@ -1,10 +1,17 @@
 ## List of Fixes for Simple5e 2.0
 
-- [Players can change and view NPC hit points](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-can-change-and-view-npc-hit-points)
-- [Initiative bonus exposed when rolling NPC initiative](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#initiative-bonus-exposed-when-rolling-npc-initiative)
-- [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions)
-- [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions)
-- [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long)
+- [Players can change and view NPC hit points](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-can-change-and-view-npc-hit-points) (#7)
+- [Initiative bonus exposed when rolling NPC initiative](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#initiative-bonus-exposed-when-rolling-npc-initiative) (#11)
+- [Custom Counters buggy in macros made with 'Create Actions'](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#custom-counters-buggy-in-macros-made-with-create-actions) (#6)
+- [Players Cannot Create Actions](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#players-cannot-create-actions) (#9)
+- [Some tooltips too long](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#some-tooltips-too-long) (#2)
+- [Remove All macro doesn't handle invisibility and inspiration properly](https://github.com/melek/Simple5e/wiki/Simple-5e-2.0-Repair-instructions#) (#5)
+
+The following issues are also known and you can resolve them by updating to Simple5e 2.1:
+- Invisibility macro shows players too much information and fails on multiple tokens (#13)
+- TempHP not calculated in Heal and Damage NPC campaign macros (#10)
+- 'Dead' state too distracting (#12)
+- 
 
 ## Players can change and view NPC hit points
 Players can use the 'Damage NPC' and 'Heal NPC' macros on the campaign panel to update monster HP. This also outputs the actual monster HP to the player who runs it.
@@ -53,3 +60,12 @@ That's it! You can remove the GM panel version of the macro if you wish. If you 
 
 ## Some tooltips too long
 In the lower part of the Campaign macro panel, some tooltips are obnoxiously long. To shorten them, right click on the macro, select the 'Details' tab, and shorten or delete the entire tooltip for each offending macro.
+
+## Remove All macro doesn't handle invisibility and inspiration properly
+To fix, edit the Remove All macro and replace the entire existing macro with the following snippet:
+> ```[h, if(state.Invisible): setOwnerOnlyVisible(0)]
+> [h: vInspiration = state.Inspiration]
+> [h: setAllStates(0)]
+> [h: state.Inspiration = vInspiration]
+> [h: vStateProps = "Concentration, Exhaustion, DeathSuccesses, DeathFails"]
+> [h, foreach(vProp, vStateProps, ""): resetProperty(vProp)]```

@@ -2,7 +2,7 @@
 
 There are 3 ways to update from 2.0 to Simple5e 2.1:
 
-1. *Import the updated properties and macros into your campaign* If you have not changed any default Campaign or GM panel macros and have not changed any Campaign Properties (Token Properties, Campaign Repositories, Sights, Lights, States, or Bars):
+1. ***Import the updated properties and macros into your campaign*** If you have not changed any default Campaign or GM panel macros and have not changed any Campaign Properties (Token Properties, Campaign Repositories, Sights, Lights, States, or Bars):
    1. Download the Simple5e 2.1 Parts: Properties, Campaign Macros, and GM Macros (The token macros have not changed)
    2. *Backup your campaign*!
    3. Right click on the Campaign macro panel and click 'Clear Panel...'. Hit 'Yes'.
@@ -12,8 +12,8 @@ There are 3 ways to update from 2.0 to Simple5e 2.1:
    7. Click 'Import' in the lower-left corner.
    8. Select the CAMPAIGN PROPERTIES you downloaded and hit 'Open'. Then hit 'Ok'. 
    9. That's all, you're done!
-2. *Use the Update Token*. A special Update Token has been created which has all the updated macros and instructions for updating right in MapTool. To use, [download the Update Token here](https://github.com/melek/Simple5e/releases/download/v2.1/Simple.5e.v2.1.Update.rptok) and drag it into MapTool.
-3. *Fix major issues manually from instructions below.* You can browse the fixes below and implement them at your own pace.
+2. ***Use the Update Token***. A special Update Token has been created which has all the updated macros and instructions for updating right in MapTool. To use, [download the Update Token here](https://github.com/melek/Simple5e/releases/download/v2.1/Simple.5e.v2.1.Update.rptok) and drag it into MapTool.
+3. ***Fix major issues manually from instructions below.*** You can browse the fixes below and implement them at your own pace.
 
 ## Manual Fixes for to Simple5e 2.0
 

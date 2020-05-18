@@ -3,13 +3,15 @@ Simple5e doesn't handle every class feature natively, which is what makes it so 
 Unfortunately, some abilities just have to be considered in the code. Bards get 'Jack of All Trades' at level two, allowing them to add half their proficiency bonus to any skill they aren't proficient in.
 
 ## Auto-update the Bard's token with a macro
-I wrote a macro to help players do this quickly. If you would rather fix it yourself, skip to 'Update Skill Macro Commands'.
+I wrote a macro to help players quickly update Bard tokens to use half their proficiency bonus for all untrained skills. If you would rather fix it yourself, skip to 'Update Skill Macro Commands'.
 
 1. [Download the Jack of All Trades macro](https://github.com/melek/Simple5e/raw/master/Utility%20Macros/Jack%20of%20All%20Trades.mtmacro).
 2. Right click on the Bard token's macro panel (either by selecting or impersonating the token), and click `Import...`.
 3. Select the macro you downloaded in Step 1.
 4. Click the large `Jack of All Trades` macro button. You should get a bit of a delay and then text will appear in chat.
 5. Delete the Jack of All Trades macro from the token. You're done!
+
+Note that now instead of 'Untrained', hovering over an untrained skill will say 'Jack of All Trades' and then the bonus.
 
 ## Manually updating Bard tokens for 'Jack of All Trades'
 

@@ -45,9 +45,15 @@ Alternatively, use the 'Jack of All Trades' macro linked in the previous subhead
 For the steps below, you can hit `Ctrl/Cmd + Shift + H` to access the search/replace bar in the macro editor to make it easier. Because of limitations to the Simple5e 2.1 and earlier 'Macro Search & Replace' utility, asterisks will not work in that tool so you'll have to edit lines these manually.
 
 1. Edit the Bard token's `Sheet` macro.
-2. Locate line 89, `[vRollBonus = vAttMod + " + (Proficiency * " + vSkillProf + ")"]`
-3. Replace line 89 with `[vRollBonus = vAttMod + " + max(floor(Proficiency/2), Proficiency * " + vSkillProf + ")"]`
+2. Locate lines 89-92, `[vRollBonus...`
+3. **Replace** line 89-92 with:
+> ```
+> 	[vRollBonus = vAttMod + " + max(floor(Proficiency/2), Proficiency * " + vSkillProf + ")"]
+>	[vTooltip = "1d20 + " + vRollBonus + " = " + 
+>		vRoll + " + " + getProperty(vAttMod) + " + " + if(getProperty(vSkillProf) > 0, Proficiency + " * " + getProperty(vSkillProf), floor(Proficiency / 2))]
+>	[vRollresult = vRoll + getProperty(vAttMod) + max(floor(Proficiency/2), Proficiency * getProperty(vSkillProf))]
+> ```
 4. Locate line 457, `[h: vSkillBonus = vSkill * Proficiency + vMod]`
-5. Replace line 457 with `[h: vSkillBonus =  max(floor(Proficiency/2), vSkill * Proficiency) + vMod]`
+5. **Replace** line 457 with `[h: vSkillBonus =  max(floor(Proficiency/2), vSkill * Proficiency) + vMod]`
 
 That's it, you're done! All untrained bonuses on the Skill sheet will appear with half the proficiency bonus, and clicking on them will perform the correct roll.

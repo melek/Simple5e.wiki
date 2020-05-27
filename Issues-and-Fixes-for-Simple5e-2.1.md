@@ -2,6 +2,8 @@
 
 Unfortunately, a bug in MapTool prevents players from clicking the roller links on their own character sheets in Simple5e. A fix is on the way for MapTool 1.8, but in the meantime you can use this fix to allow players to click on Skills, Saves, and Ability Checks from their character sheets in your Simple5e game.
 
+### Preparing a 'Sheet' Campaign Macro for all players
+
 The principle is we will have to move a 'Sheet' macro to the Campaign panel, and then edit your players' 'Sheet' macros to point to that, instead. We'll also add a quick security check to make sure players don't run that sheet on any tokens they don't own, lest they see all the gooey details of our Monsters and NPCs.
 
 1. Open the Campaign and GM panel so you can see both side-by-side.
@@ -20,11 +22,15 @@ The principle is we will have to move a 'Sheet' macro to the Campaign panel, and
    [macro("Sheet@campaign"):""]
    ```
 
+### Preparing customized 'Sheet' Campaign Macro for a player
+
 If you have a customized 'Sheet' macro for a particular player, for instance a Bard with the Jack of All Trades customization, no problem:
+
 1. Rename the specialized 'Sheet' macro something distinctive like 'Sheet - Bard'. 
 2. Copy the specialized Sheet macro to the Campaign macro panel by dragging and dropping. 
-3. Paste the security snippet from step 3 above to the top of the macro.
-4. Replace just that player's token macro with a reference to the specialized sheet macro: 
+3. Edit the Sheet macro and check 'Apply to selected tokens' in the Config tab.
+4. Paste the security snippet from step 3 above to the top of the macro.
+5. Replace just that player's token macro with a reference to the specialized sheet macro: 
    ```
    [macro("Sheet - Bard@campaign"):""]
    ```

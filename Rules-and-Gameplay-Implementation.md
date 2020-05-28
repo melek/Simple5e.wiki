@@ -21,7 +21,7 @@ Simple5e attempts to offer the core mechanics for Dungeons & Dragons 5th edition
 - [Thanks for Reading!](https://github.com/melek/Simple5e/wiki/Rules-and-Gameplay-Implementation#thanks-for-reading)
 
 ## Simple5e Property Names
-Every MapTool framework has to make decisions about how to name properties. Simple5e tries to use a consistent, easy to read and understand nomenclature across all campaign properties to make the framework as obvious and easy to extend as possible. Following are some specific notes about the naming of the Basic token states, in particular.
+Every MapTool framework has to make decisions about how to name properties. Simple5e tries to use a consistent, easy to read and understand nomenclature across all campaign properties to make the framework relatively obvious and easy to extend. Following are some specific notes about the naming of the Basic token states, in particular.
 - **Token Properties**: Most of the normal Simple5e Token property names are fully written out and capitalized. The exceptions are:
    - `CharLevel` means 'Character Level'. This property is not named simply 'Level' to avoid possible confusion with spell levels, class levels, etc. in macros.
    - `HP` stands for Hit Points, `Temp` is short for `Temporary`, `Max` means 'Maximum', and `AC` stands for Armor Class.

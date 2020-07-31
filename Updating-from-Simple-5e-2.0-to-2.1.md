@@ -1,6 +1,6 @@
 # Updating Simple5e 2.0 to 2.1
 
-** This is an old article kept so links don't break. Please go [Updating Simple5e](to https://github.com/melek/Simple5e/wiki/Updating-Simple5e) for updated instructions. **
+** This is an old article kept so links don't break. Please go [Updating Simple5e](https://github.com/melek/Simple5e/wiki/Updating-Simple5e) for updated instructions. **
 There are 3 ways to update from 2.0 to Simple5e 2.1:
 
 1. ***Import the updated properties and macros into your campaign.*** 

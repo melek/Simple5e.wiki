@@ -14,7 +14,7 @@ If you have not changed any default Campaign or GM panel macros and have not cha
    8. Select the CAMPAIGN PROPERTIES you downloaded and hit 'Open'. Then hit 'Ok'. 
    9. That's all, you're done!
 2. ***Use the Update Token.*** 
-A special Update Token has been created which has all the updated macros and instructions for updating right in MapTool. To use, [download the Update Token here](https://github.com/melek/Simple5e/releases/download/v2.1/Simple.5e.v2.1.Update.rptok) and drag it into MapTool.
+A special Update Token has been created which has all the updated macros and instructions for updating right in MapTool. To use, [download the Update Token here](https://github.com/melek/Simple5e/releases/download/v2.2/Simple.5e.2.2.Update.rptok) and drag it into MapTool.
 3. ***Fix major issues manually from instructions below.*** 
 You can browse the fixes below and implement them at your own pace.
 
